@@ -175,7 +175,7 @@
             (mg/MongolText.
              (if has-title?
                current-title
-               "ᠡᠵᠢ ᠶᠢᠨ ᠲᠦᠷᠦᠭᠰᠡᠨ ᠡᠳᠦᠷ")
+               "ᠡᠵᠢ᠎ᠶᠢᠨ ᠲᠦᠷᠦᠭᠰᠡᠨ ᠡᠳᠦᠷ")
              .style (m/TextStyle.
                      .fontFamily theme/default-font
                      .fontSize 20.0
@@ -346,7 +346,7 @@
                 cur-title
                 #(open-mongol-title-input!
                   dialog-ctx
-                  "ᠣᠢ ᠶᠢᠨ ᠨᠡᠷ᠎ᠡ"
+                  "ᠣᠢ᠎ᠶᠢᠨ ᠨᠡᠷ᠎ᠡ"
                   cur-title
                   (fn [new-title]
                     (swap! form-state assoc :title new-title))))
@@ -399,7 +399,7 @@
                      .child
                      (mg/MongolText.
                       (if is-solar?
-                        (str cur-month " ᠰᠠᠷ᠎ᠠ ᠶᠢᠨ " cur-day)
+                        (str cur-month " ᠰᠠᠷ᠎ᠠ᠎ᠶᠢᠨ " cur-day)
                         (str (lunar/format-lunar-month cur-month) "\n" (lunar/format-lunar-day cur-day)))
                       .style (m/TextStyle.
                               .fontFamily theme/default-font
@@ -418,7 +418,7 @@
                                  ;; Automatically open the Mongolian virtual keyboard dialog if title is still empty!
                                  (open-mongol-title-input!
                                   dialog-ctx
-                                  "ᠣᠢ ᠶᠢᠨ ᠨᠡᠷ᠎ᠡ"
+                                  "ᠣᠢ᠎ᠶᠢᠨ ᠨᠡᠷ᠎ᠡ"
                                   ""
                                   (fn [entered]
                                     (swap! form-state assoc :title entered)))

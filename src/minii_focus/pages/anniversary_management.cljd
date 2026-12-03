@@ -41,7 +41,7 @@
 (defn- anniversary-date-text
   [is-solar? month day]
   (if is-solar?
-    (str month " ᠰᠠᠷ᠎ᠠ ᠶᠢᠨ " day)
+    (str month " ᠰᠠᠷ᠎ᠠ᠎ᠶᠢᠨ " day)
     (str (lunar/format-lunar-month month) " " (lunar/format-lunar-day day))))
 
 (defn- anniversary-type-label

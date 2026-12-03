@@ -10,7 +10,7 @@
 
 (def traditional-festivals
   [   {:id "fest-tsagaan-sar"
-    :title "ᠴᠠᠭᠠᠨ ᠰᠠᠷ᠎ᠠ ᠶᠢᠨ ᠰᠢᠨ᠎ᠡ ᠶᠢᠨ ᠨᠢᠭᠡᠨ"
+    :title "ᠴᠠᠭᠠᠨ ᠰᠠᠷ᠎ᠠ᠎ᠶᠢᠨ ᠰᠢᠨ᠎ᠡ ᠶᠢᠨ ᠨᠢᠭᠡᠨ"
     :calendar-type :lunar
     :is-solar? false
     :month 1
